@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Glow Beauty Salon</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #fce4ec;
+        }
+        header {
+            background-color: #d81b60;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background-color: #ad1457;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 15px;
+            text-decoration: none;
+            font-size: 18px;
+        }
+        section {
+            padding: 20px;
+        }
+        .gallery img {
+            width: 250px;
+            height: 180px;
+            margin: 10px;
+            border-radius: 10px;
+        }
+        .services {
+            background: #f8bbd0;
+            padding: 10px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+        form {
+            background: #f48fb1;
+            padding: 15px;
+            border-radius: 10px;
+        }
+        input, select, textarea {
+            width: 95%;
+            padding: 10px;
+            margin-top: 10px;
+        }
+        button {
+            background: #d81b60;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Glow Beauty Salon</h1>
+    <p>Your beauty, our passion ✨</p>
+</header>
+
+<nav>
+    <a href="#services">Services</a>
+    <a href="#booking">Book Appointment</a>
+    <a href="#gallery">Gallery</a>
+</nav>
+
+<section id="services">
+    <h2>Our Services</h2>
+
+    <div class="services">
+        <h3>💆 Facial Treatment</h3>
+        <p>Deep cleansing, glow facial, anti-aging facial.</p>
+        <p><b>Price:</b> ₹499 – ₹1499</p>
+    </div>
+
+    <div class="services">
+        <h3>💇 Hair Styling</h3>
+        <p>Haircut, smoothening, keratin, coloring.</p>
+        <p><b>Price:</b> ₹199 – ₹1999</p>
+    </div>
+
+    <div class="services">
+        <h3>💅 Nail Art</h3>
+        <p>Basic manicure, premium nail extensions.</p>
+        <p><b>Price:</b> ₹299 – ₹999</p>
+    </div>
+</section>
+
+<section id="booking">
+    <h2>Online Booking</h2>
+    <form>
+        <label>Your Name</label>
+        <input type="text" placeholder="Enter full name" required>
+
+        <label>Phone Number</label>
+        <input type="text" placeholder="Enter phone number" required>
+
+        <label>Select Service</label>
+        <select>
+            <option>Facial Treatment</option>
+            <option>Hair Styling</option>
+            <option>Nail Art</option>
+        </select>
+
+        <label>Preferred Date</label>
+        <input type="date">
+
+        <button type="submit">Book Now</button>
+    </form>
+</section>
+
+<section id="gallery">
+    <h2>Before & After Gallery</h2>
+    <div class="gallery">
+        <!-- Working image links -->
+        <img src="https://i.imgur.com/tsvQv3S.jpg" alt="Before After 1">
+        <img src="https://i.imgur.com/Y3n6m8u.jpg" alt="Before After 2">
+        <img src="https://i.imgur.com/CmWwZqF.jpg" alt="Before After 3">
+    </div>
+</section>
+
+<footer style="background:#ad1457; color:white; text-align:center; padding:10px;">
+    <p>© 2025 Glow Beauty Salon | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
